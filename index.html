@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SOLO GAMING — a premium gaming store demo for games, gear and accessories.">
+  <meta name="theme-color" content="#090b12">
+  <title>SOLO GAMING — Level Up Your Setup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">NEXT LEVEL STARTS HERE <span>•</span> FREE SHIPPING ON DEMO ORDERS OVER ₹2,999</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="SOLO GAMING home"><span class="brand-mark">S</span><span>SOLO<span class="brand-light"> GAMING</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">About</a>
+    </nav>
+    <button class="cart-button" id="cartOpen" aria-label="Open cart">CART <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> THE NEXT GENERATION OF PLAY</p>
+        <h1>PLAY HARD.<br><em>STAY</em> LEGENDARY.</h1>
+        <p class="hero-description">Gear up with standout gaming essentials, desk upgrades and must-have accessories. Your next level begins here.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#shop">EXPLORE THE DROP <span>↗</span></a><a class="text-link" href="#categories">DISCOVER CATEGORIES <span>↓</span></a></div>
+        <div class="hero-stats"><div><strong>01</strong><span>YOUR GAME</span></div><div><strong>∞</strong><span>POSSIBILITIES</span></div><div><strong>100%</strong><span>GAMER ENERGY</span></div></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract neon gaming setup illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <div class="monitor"><div class="monitor-screen"><span class="screen-cross">✦</span><b>LEVEL<br>UP</b><small>NO LIMITS / NO PAUSE</small></div><div class="monitor-stand"></div></div>
+        <div class="controller">⌁</div><div class="hero-chip chip-one">NEXT<br>LEVEL</div><div class="hero-chip chip-two">EST. MMXXVI</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span>01 / 04</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Store highlights"><div>GEAR UP <b>✦</b> GAME ON <b>✦</b> STAY SOLO <b>✦</b> GEAR UP <b>✦</b> GAME ON <b>✦</b> STAY SOLO <b>✦</b></div></section>
+
+    <section class="section categories" id="categories">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR LOADOUT</p><h2>SHOP BY <em>CLASS.</em></h2></div><p>Build a setup that feels like yours. Pick your category and find your edge.</p></div>
+      <div class="category-grid">
+        <a class="category-card cat-games" href="#shop" data-filter="Games"><span class="category-number">01 / DIGITAL</span><span class="category-icon">▣</span><strong>GAMES</strong><span class="category-arrow">↗</span></a>
+        <a class="category-card cat-gear" href="#shop" data-filter="Gear"><span class="category-number">02 / HARDWARE</span><span class="category-icon">⌘</span><strong>GAMING GEAR</strong><span class="category-arrow">↗</span></a>
+        <a class="category-card cat-accessories" href="#shop" data-filter="Accessories"><span class="category-number">03 / EXTRAS</span><span class="category-icon">✳</span><strong>ACCESSORIES</strong><span class="category-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section shop" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE SOLO SELECTION</p><h2>FEATURED <em>DROPS.</em></h2></div><p>Curated essentials for your next session. Demo products and prices are illustrative.</p></div>
+      <div class="shop-toolbar"><div class="filters" role="group" aria-label="Filter products"><button class="filter active" data-filter="All">ALL ITEMS</button><button class="filter" data-filter="Games">GAMES</button><button class="filter" data-filter="Gear">GEAR</button><button class="filter" data-filter="Accessories">ACCESSORIES</button></div><span class="result-count" id="resultCount">06 PRODUCTS</span></div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="Gear"><div class="product-visual visual-headset"><span class="product-tag">BEST SELLER</span><div class="product-emoji">🎧</div><span class="visual-caption">AUDIO / 001</span></div><div class="product-info"><div><p class="product-category">GEAR · AUDIO</p><h3>Phantom X Headset</h3></div><div class="product-buy"><strong>₹2,499</strong><button class="add-button" data-id="1" aria-label="Add Phantom X Headset to cart">+</button></div></div></article>
+        <article class="product-card" data-category="Gear"><div class="product-visual visual-keyboard"><span class="product-tag">NEW DROP</span><div class="product-emoji">⌨️</div><span class="visual-caption">CONTROL / 002</span></div><div class="product-info"><div><p class="product-category">GEAR · CONTROL</p><h3>Pulse Mechanical Keyboard</h3></div><div class="product-buy"><strong>₹3,999</strong><button class="add-button" data-id="2" aria-label="Add Pulse Mechanical Keyboard to cart">+</button></div></div></article>
+        <article class="product-card" data-category="Accessories"><div class="product-visual visual-mouse"><span class="product-tag">LIGHTWEIGHT</span><div class="product-emoji">🖱️</div><span class="visual-caption">PRECISION / 003</span></div><div class="product-info"><div><p class="product-category">ACCESSORIES · CONTROL</p><h3>Viper Wireless Mouse</h3></div><div class="product-buy"><strong>₹1,799</strong><button class="add-button" data-id="3" aria-label="Add Viper Wireless Mouse to cart">+</button></div></div></article>
+        <article class="product-card" data-category="Accessories"><div class="product-visual visual-pad"><span class="product-tag">DESK ESSENTIAL</span><div class="product-emoji">▤</div><span class="visual-caption">SURFACE / 004</span></div><div class="product-info"><div><p class="product-category">ACCESSORIES · DESK</p><h3>Neon XL Desk Mat</h3></div><div class="product-buy"><strong>₹899</strong><button class="add-button" data-id="4" aria-label="Add Neon XL Desk Mat to cart">+</button></div></div></article>
+        <article class="product-card" data-category="Games"><div class="product-visual visual-game"><span class="product-tag">DIGITAL PICK</span><div class="product-emoji">◈</div><span class="visual-caption">DIGITAL / 005</span></div><div class="product-info"><div><p class="product-category">GAMES · DIGITAL</p><h3>Indie Game Collection</h3></div><div class="product-buy"><strong>₹1,299</strong><button class="add-button" data-id="5" aria-label="Add Indie Game Collection to cart">+</button></div></div></article>
+        <article class="product-card" data-category="Gear"><div class="product-visual visual-mic"><span class="product-tag">STREAM READY</span><div class="product-emoji">🎙️</div><span class="visual-caption">VOICE / 006</span></div><div class="product-info"><div><p class="product-category">GEAR · STREAMING</p><h3>Studio USB Microphone</h3></div><div class="product-buy"><strong>₹2,199</strong><button class="add-button" data-id="6" aria-label="Add Studio USB Microphone to cart">+</button></div></div></article>
+      </div>
+    </section>
+
+    <section class="promo" id="about"><div class="promo-mark">S<span>G</span></div><div><p class="eyebrow">BUILT FOR THE PLAYERS</p><h2>YOUR SETUP.<br><em>YOUR RULES.</em></h2><p>SOLO GAMING is a demo storefront concept for gamers who care about their gear, their space and the experience. Make it yours.</p><a href="#shop" class="button button-light">BUILD YOUR LOADOUT ↗</a></div><div class="promo-side">PLAY<br>WITHOUT<br>LIMITS<span>✦</span></div></section>
+
+    <section class="newsletter"><div><p class="eyebrow">STAY IN THE LOOP</p><h2>THE NEXT DROP<br>IS <em>COMING.</em></h2></div><form id="newsletterForm"><label for="email">GET DEMO UPDATES</label><div class="email-row"><input id="email" type="email" placeholder="Your email address" required><button type="submit" aria-label="Submit email">↗</button></div><small id="newsletterMessage">Demo only — this form does not send or store your email.</small></form></section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">S</span><span>SOLO<span class="brand-light"> GAMING</span></span></a><p>© 2026 SOLO GAMING — DEMO STORE</p><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
+
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-header"><div><p class="eyebrow">YOUR LOADOUT</p><h2 id="cartTitle">YOUR CART<span>.</span></h2></div><button id="cartClose" class="close-button" aria-label="Close cart">×</button></div>
+      <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is waiting for its first pick.</p></div>
+      <div class="cart-footer"><div><span>DEMO TOTAL</span><strong id="cartTotal">₹0</strong></div><button id="checkoutButton" class="button button-primary full-button">DEMO CHECKOUT</button><small>Demo only. No payment or order will be processed.</small></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
